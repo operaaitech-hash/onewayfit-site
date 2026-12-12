@@ -1,0 +1,44 @@
+# One Way Fit
+
+> One Way Fit is a free iPhone app from ONE WAY FIT APP LIMITED (UK) for finding a personal trainer: swipe through coaches near a UK postcode, see each coach's price, specialties, reviews and free times, book a 60-minute session (at a venue, at your address or online) and pay for it by card in the app. The card is charged at booking; if the coach declines or does not answer in time the client is refunded in full automatically, and a confirmed session can be cancelled for a full refund up to 24 hours before it starts. Coaches set their own prices and One Way Fit keeps a 15% service fee from the coach's side. App Store: https://apps.apple.com/gb/app/one-way-fit/id6762140972
+
+## Site pages
+- [One Way Fit](https://onewayfit.app/): Find a personal trainer near you, book a 60-minute session and pay for it in the app.
+- [Support](https://onewayfit.app/support/): How to contact One Way Fit.
+- [Privacy Policy](https://onewayfit.app/privacy/): How the One Way Fit website handles personal data.
+- [App Privacy Policy](https://onewayfit.app/app-privacy/): How the One Way Fit app handles personal data.
+- [Terms and Conditions](https://onewayfit.app/terms/): Terms for using the One Way Fit website.
+
+## Guides
+- [How Much Exercise Should I Do a Week? The UK Guidelines Explained](https://onewayfit.app/guides/how-much-exercise-should-i-do-a-week/): UK adults should aim for 150 minutes of moderate or 75 minutes of vigorous activity a week, plus strength work on 2 days. What counts and how to fit it in.
+- [New Year Fitness Plan: Start in January, Still Training in March](https://onewayfit.app/guides/new-year-fitness-plan/): Start small in January and build to 150 minutes a week plus 2 strength days by March. A 12-week plan based on UK Chief Medical Officer and NHS advice.
+- [How Much Does a Personal Trainer Cost in the UK and London?](https://onewayfit.app/guides/personal-trainer-cost-uk/): A one-to-one session with a UK personal trainer costs about £40 to £55, and more in London. Real published prices, what changes them and what a month costs.
+- [How Often Should You See a Personal Trainer?](https://onewayfit.app/guides/how-often-should-you-see-a-personal-trainer/): Most people do well with one or two sessions a week, matched to the UK advice of strength training on two days. How to pick a pattern for your goal and budget.
+- [How to Find a Good Personal Trainer](https://onewayfit.app/guides/how-to-choose-a-personal-trainer/): A good personal trainer is Level 3 qualified, insured, asks about your health first and is clear about money. A checklist, questions to ask and warning signs.
+- [Personal Trainer vs Gym Classes vs Online Coaching: Which Suits You?](https://onewayfit.app/guides/personal-trainer-vs-gym-classes-vs-online-coaching/): One-to-one training costs most and teaches technique best, classes cost least per hour, and online coaching suits people who already train. Costs compared.
+- [What Qualifications Does a Personal Trainer Need in the UK?](https://onewayfit.app/guides/personal-trainer-qualifications-uk/): The UK standard is a Level 3 personal training qualification, after a Level 2 gym instructor course. What that means, how to check it and what else to ask.
+- [Your First Personal Training Session: What to Expect](https://onewayfit.app/guides/first-personal-training-session-what-to-expect/): A first session usually starts with questions about your health and goals, then simple movements so the trainer sees where you are. What to bring and ask.
+
+## Comparisons
+- [Fit3r vs One Way Fit for Finding a Personal Trainer](https://onewayfit.app/compare/one-way-fit-vs-fit3r/): Fit3r has trainers bid on your goal with a multi-week plan. One Way Fit lets you book and pay for single sessions. How each works, from their own pages.
+- [One Way Fit vs a Personal Trainer at Your Gym](https://onewayfit.app/compare/one-way-fit-vs-a-gym-personal-trainer/): A trainer at your gym is convenient and often sells packages. One Way Fit shows coaches near you with prices up front and automatic refunds. A fair comparison.
+
+## How the app works
+- [Cancellations and Refunds on One Way Fit](https://onewayfit.app/features/cancellations-and-refunds/): Cancel a confirmed session 24 hours or more ahead for a full refund. If the coach declines, does not answer or cancels, you are refunded in full automatically.
+- [One Way Fit for Personal Trainers: Get Booked by Clients Near You](https://onewayfit.app/features/one-way-fit-for-personal-trainers/): Join One Way Fit free, set your own price per 60-minute session and get booked and paid in the app by clients near you. You keep 85%, paid to a UK bank account.
+- [How Booking a Personal Trainer Works on One Way Fit](https://onewayfit.app/features/how-booking-works/): Find a coach near your postcode, pick a day, time and place, and pay by card in the app. The coach confirms, or you are refunded in full automatically.
+
+## Personal training for
+- [Personal Trainer for Beginners: What to Expect and What to Ask](https://onewayfit.app/for/personal-trainer-for-beginners/): What a beginner should expect from a personal trainer, how gradually to start, what the UK guidelines ask of you, and the questions to ask before you book.
+
+## More guides
+- [Benefits of Having a Personal Trainer](https://onewayfit.app/guides/benefits-of-personal-trainer/): What working with a personal trainer can do for you, from technique to accountability.
+- [Strength Training for Beginners](https://onewayfit.app/guides/strength-training-for-beginners/): Which exercises to start with, how often to train and a simple programme to follow.
+- [Best Exercises for Weight Loss](https://onewayfit.app/guides/best-exercises-for-weight-loss/): Walking, strength training and HIIT compared, with a practical weekly plan.
+- [Home Workout vs Gym: Which Is Better?](https://onewayfit.app/guides/home-workout-vs-gym/): Home workouts and gym training compared on cost, convenience, equipment and results.
+- [How to Build Muscle at Home](https://onewayfit.app/guides/how-to-build-muscle-at-home/): Exercises, a simple programme and food basics for building muscle with little or no kit.
+- [How Many Calories Should I Eat?](https://onewayfit.app/guides/how-many-calories-should-i-eat/): General calorie ranges for fat loss, maintenance and muscle gain.
+- [What Is Reformer Pilates?](https://onewayfit.app/guides/what-is-reformer-pilates/): What Reformer Pilates is, what it costs and what to expect from a first class.
+
+## About
+- [Oliver Hammond](https://onewayfit.app/about/oliver-hammond/): Co-founder and director, One Way Fit. Who writes the guides and how they are checked.
