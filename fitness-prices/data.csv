@@ -1,0 +1,454 @@
+# Our analysis of price quotes published by the Office for National Statistics. Contains public sector information licensed under the Open Government Licence v3.0.
+# Source: https://www.ons.gov.uk/economy/inflationandpriceindices/datasets/consumerpriceindicescpiandretailpricesindexrpiitemindicesandpricequotes
+# Licence: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+# Worked out by One Way Fit. We are not ONS and ONS has not checked or endorsed this file. Method: https://onewayfit.app/fitness-prices/method/
+# ONS: "The figures are provided for research purposes only, are not accredited official statistics, and users should exercise caution when drawing conclusions from their use."
+item,ons_item_id,month,valid_prices,middle_price_gbp,lower_quartile_gbp,upper_quartile_gbp
+"Private gym membership, annual fee",640226,2013-01,114,427.50,310.50,534.30
+"Private gym membership, annual fee",640226,2013-02,113,432.00,300.00,536.00
+"Private gym membership, annual fee",640226,2013-03,113,432.00,300.00,536.00
+"Private gym membership, annual fee",640226,2013-04,110,423.00,300.40,534.30
+"Private gym membership, annual fee",640226,2013-05,111,423.00,310.70,532.60
+"Private gym membership, annual fee",640226,2013-06,113,432.00,301.60,529.20
+"Private gym membership, annual fee",640226,2013-07,112,427.50,307.90,537.00
+"Private gym membership, annual fee",640226,2013-08,112,421.50,300.00,530.90
+"Private gym membership, annual fee",640226,2013-09,114,419.70,302.20,534.30
+"Private gym membership, annual fee",640226,2013-10,115,419.40,302.80,538.00
+"Private gym membership, annual fee",640226,2013-11,114,396.00,302.20,529.15
+"Private gym membership, annual fee",640226,2013-12,115,400.00,305.80,531.60
+"Private gym membership, annual fee",640226,2014-01,115,410.00,305.80,531.60
+"Private gym membership, annual fee",640226,2014-02,114,415.00,310.50,532.80
+"Private gym membership, annual fee",640226,2014-03,114,410.00,300.40,529.15
+"Private gym membership, annual fee",640226,2014-04,114,420.00,300.40,532.80
+"Private gym membership, annual fee",640226,2014-05,114,420.00,300.40,532.80
+"Private gym membership, annual fee",640226,2014-06,114,420.00,300.40,532.80
+"Private gym membership, annual fee",640226,2014-07,113,420.00,300.00,540.00
+"Private gym membership, annual fee",640226,2014-08,114,420.00,300.40,545.25
+"Private gym membership, annual fee",640226,2014-09,112,420.00,301.20,547.50
+"Private gym membership, annual fee",640226,2014-10,113,420.00,300.00,547.00
+"Private gym membership, annual fee",640226,2014-11,114,420.00,303.00,548.50
+"Private gym membership, annual fee",640226,2014-12,114,420.00,301.00,548.50
+"Private gym membership, annual fee",640226,2015-01,113,420.00,312.00,549.00
+"Private gym membership, annual fee",640226,2015-02,114,420.00,306.00,542.55
+"Private gym membership, annual fee",640226,2015-03,114,426.00,306.00,542.55
+"Private gym membership, annual fee",640226,2015-04,114,420.00,301.00,548.50
+"Private gym membership, annual fee",640226,2015-05,111,432.00,300.00,550.50
+"Private gym membership, annual fee",640226,2015-06,114,415.00,300.00,548.50
+"Private gym membership, annual fee",640226,2015-07,113,420.00,300.00,549.00
+"Private gym membership, annual fee",640226,2015-08,112,409.00,300.00,549.75
+"Private gym membership, annual fee",640226,2015-09,115,410.00,300.00,548.00
+"Private gym membership, annual fee",640226,2015-10,113,420.00,300.00,549.00
+"Private gym membership, annual fee",640226,2015-11,115,420.00,300.00,548.00
+"Private gym membership, annual fee",640226,2015-12,112,426.00,300.00,549.75
+"Private gym membership, annual fee",640226,2016-01,115,420.00,300.00,548.00
+"Private gym membership, annual fee",640226,2016-02,110,432.00,300.00,556.95
+"Private gym membership, annual fee",640226,2016-03,110,435.00,300.00,556.95
+"Private gym membership, annual fee",640226,2016-04,110,429.00,299.91,551.25
+"Private gym membership, annual fee",640226,2016-05,114,429.00,299.91,551.25
+"Private gym membership, annual fee",640226,2016-06,111,438.60,300.00,555.30
+"Private gym membership, annual fee",640226,2016-07,115,431.89,300.00,564.30
+"Private gym membership, annual fee",640226,2016-08,114,425.95,300.00,559.65
+"Private gym membership, annual fee",640226,2016-09,113,431.89,300.00,570.00
+"Private gym membership, annual fee",640226,2016-10,112,425.95,300.00,558.95
+"Private gym membership, annual fee",640226,2016-11,114,425.95,300.00,556.95
+"Private gym membership, annual fee",640226,2016-12,113,431.89,300.00,558.60
+"Private gym membership, annual fee",640226,2017-03,113,420.00,300.00,549.00
+"Private gym membership, annual fee",640226,2017-04,114,420.00,299.88,551.25
+"Private gym membership, annual fee",640226,2017-05,113,420.00,299.88,552.00
+"Private gym membership, annual fee",640226,2017-06,114,420.00,292.35,552.00
+"Private gym membership, annual fee",640226,2017-07,113,420.00,290.00,552.00
+"Private gym membership, annual fee",640226,2017-08,113,420.00,299.40,558.60
+"Private gym membership, annual fee",640226,2017-09,113,420.00,299.88,560.00
+"Private gym membership, annual fee",640226,2017-10,114,420.00,299.88,559.65
+"Private gym membership, annual fee",640226,2017-11,115,420.00,299.88,559.30
+"Private gym membership, annual fee",640226,2017-12,113,420.00,299.88,570.00
+"Private gym membership, annual fee",640226,2018-01,115,420.00,299.88,581.94
+"Private gym membership, annual fee",640226,2018-02,113,420.00,299.88,576.00
+"Private gym membership, annual fee",640226,2018-03,114,420.00,299.88,574.50
+"Private gym membership, annual fee",640226,2018-04,114,420.00,299.88,570.00
+"Private gym membership, annual fee",640226,2018-05,114,420.00,299.88,570.00
+"Private gym membership, annual fee",640226,2018-06,111,420.00,299.94,582.00
+"Private gym membership, annual fee",640226,2018-07,114,420.00,299.88,574.50
+"Private gym membership, annual fee",640226,2018-08,115,420.00,299.94,573.00
+"Private gym membership, annual fee",640226,2018-09,115,420.00,299.94,578.00
+"Private gym membership, annual fee",640226,2018-10,115,420.00,300.00,578.00
+"Private gym membership, annual fee",640226,2018-11,113,420.00,300.00,576.00
+"Private gym membership, annual fee",640226,2018-12,115,420.00,300.00,578.00
+"Private gym membership, annual fee",640226,2019-08,114,435.00,300.00,587.25
+"Private gym membership, annual fee",640226,2019-09,114,435.00,300.00,582.75
+"Private gym membership, annual fee",640226,2019-10,114,444.00,300.00,587.25
+"Private gym membership, annual fee",640226,2019-11,113,432.00,300.00,588.00
+"Private gym membership, annual fee",640226,2019-12,113,450.00,300.00,594.00
+"Private gym membership, annual fee",640226,2020-01,113,438.00,300.00,594.00
+"Private gym membership, annual fee",640226,2020-02,112,431.94,300.00,589.50
+"Private gym membership, annual fee",640226,2020-03,114,430.44,300.00,592.50
+"Private gym membership, annual fee",640226,2020-05,30,439.50,309.00,596.91
+"Private gym membership, annual fee",640226,2020-08,58,435.00,319.88,579.75
+"Private gym membership, annual fee",640226,2020-09,90,424.50,300.00,579.75
+"Private gym membership, annual fee",640226,2020-10,96,420.00,300.00,577.25
+"Private gym membership, annual fee",640226,2020-12,97,420.00,300.00,576.00
+"Private gym membership, annual fee",640226,2021-05,85,414.00,290.00,588.00
+"Private gym membership, annual fee",640226,2021-06,95,414.00,299.88,599.88
+"Private gym membership, annual fee",640226,2021-07,96,384.00,289.35,602.91
+"Private gym membership, annual fee",640226,2021-08,105,384.00,287.40,612.00
+"Private gym membership, annual fee",640226,2021-09,111,384.00,299.64,599.94
+"Private gym membership, annual fee",640226,2021-10,113,396.00,299.88,612.00
+"Private gym membership, annual fee",640226,2021-11,111,384.00,299.88,606.00
+"Private gym membership, annual fee",640226,2021-12,114,384.00,299.88,599.97
+"Private gym membership, annual fee",640226,2022-01,112,384.00,299.76,603.00
+"Private gym membership, annual fee",640226,2022-02,114,381.00,299.40,599.97
+"Private gym membership, annual fee",640226,2022-03,113,384.00,299.40,600.00
+"Private gym membership, annual fee",640226,2022-04,114,384.00,299.40,609.00
+"Private gym membership, annual fee",640226,2022-05,113,384.00,299.40,600.00
+"Private gym membership, annual fee",640226,2022-06,114,384.00,299.52,609.00
+"Private gym membership, annual fee",640226,2022-07,114,384.00,299.88,609.00
+"Private gym membership, annual fee",640226,2022-08,115,396.00,299.94,606.00
+"Private gym membership, annual fee",640226,2022-09,115,396.00,299.94,606.00
+"Private gym membership, annual fee",640226,2022-10,115,396.00,300.00,606.00
+"Private gym membership, annual fee",640226,2022-11,113,396.00,300.00,599.88
+"Private gym membership, annual fee",640226,2022-12,113,414.00,299.88,591.48
+"Private gym membership, annual fee",640226,2023-01,114,404.00,292.47,590.61
+"Private gym membership, annual fee",640226,2023-02,113,408.00,299.88,591.48
+"Private gym membership, annual fee",640226,2023-03,115,400.00,299.88,595.68
+"Private gym membership, annual fee",640226,2023-04,114,411.00,299.88,596.91
+"Private gym membership, annual fee",640226,2023-05,113,400.00,299.88,599.88
+"Private gym membership, annual fee",640226,2023-06,114,404.00,299.89,599.88
+"Private gym membership, annual fee",640226,2023-07,113,408.00,299.90,599.88
+"Private gym membership, annual fee",640226,2023-08,112,404.00,278.22,599.88
+"Private gym membership, annual fee",640226,2023-09,112,390.00,299.07,599.88
+"Private gym membership, annual fee",640226,2023-10,114,390.00,297.34,599.88
+"Private gym membership, annual fee",640226,2023-11,115,396.00,299.64,599.88
+"Private gym membership, annual fee",640226,2023-12,114,398.00,299.52,599.88
+"Private gym membership, annual fee",640226,2024-01,115,400.00,298.03,600.00
+"Private gym membership, annual fee",640226,2024-02,114,398.00,299.88,596.91
+"Private gym membership, annual fee",640226,2024-03,115,400.00,299.88,593.94
+"Private gym membership, annual fee",640226,2024-04,114,392.64,299.88,596.91
+"Private gym membership, annual fee",640226,2024-05,113,400.00,300.00,599.88
+"Private gym membership, annual fee",640226,2024-06,115,400.00,299.95,593.94
+"Private gym membership, annual fee",640226,2024-07,114,404.00,300.00,588.00
+"Private gym membership, annual fee",640226,2024-08,114,413.64,300.00,592.50
+"Private gym membership, annual fee",640226,2024-09,115,419.28,300.00,596.94
+"Private gym membership, annual fee",640226,2024-10,113,419.28,300.00,600.00
+"Private gym membership, annual fee",640226,2024-11,115,419.88,305.70,600.00
+"Private gym membership, annual fee",640226,2024-12,114,419.88,302.85,608.91
+"Private gym membership, annual fee",640226,2025-01,115,419.88,311.64,605.94
+"Private gym membership, annual fee",640226,2025-02,115,419.88,311.64,600.00
+"Private gym membership, annual fee",640226,2025-03,115,420.00,315.32,600.00
+"Private gym membership, annual fee",640226,2025-04,115,420.00,315.32,600.00
+"Private gym membership, annual fee",640226,2025-05,115,420.00,335.95,606.00
+"Private gym membership, annual fee",640226,2025-06,115,420.00,335.95,606.00
+"Private gym membership, annual fee",640226,2025-07,115,420.00,335.95,606.00
+"Private gym membership, annual fee",640226,2025-08,115,420.00,335.95,606.00
+"Private gym membership, annual fee",640226,2025-09,115,420.00,328.45,622.25
+"Private gym membership, annual fee",640226,2025-10,115,420.00,328.45,634.25
+"Private gym membership, annual fee",640226,2025-11,115,420.00,328.45,634.25
+"Private gym membership, annual fee",640226,2025-12,112,420.00,325.02,603.00
+"Private gym membership, annual fee",640226,2026-01,113,432.00,331.50,632.50
+"Private gym membership, annual fee",640226,2026-02,115,432.00,331.50,628.25
+"Private gym membership, annual fee",640226,2026-03,115,440.00,331.50,628.25
+"Private gym membership, annual fee",640226,2026-04,114,447.00,331.50,630.38
+"Private gym membership, annual fee",640226,2026-05,115,455.88,335.65,640.75
+"Private gym membership, annual fee",640226,2026-06,115,455.88,335.95,640.75
+"Private gym membership, annual fee",640226,2026-07,115,469.90,335.95,640.75
+"Private gym membership, annual fee",640226,2026-08,115,469.90,335.95,640.75
+"Private gym membership, annual fee",640226,2026-09,115,450.00,335.95,654.50
+"Private gym membership, annual fee",640226,2026-10,112,479.64,335.90,660.00
+"Private gym membership, annual fee",640226,2026-11,115,469.90,335.88,654.50
+"Exercise class at a leisure centre, per session",640222,2013-01,161,5.00,4.50,5.75
+"Exercise class at a leisure centre, per session",640222,2013-02,160,5.00,4.50,5.80
+"Exercise class at a leisure centre, per session",640222,2013-03,162,5.00,4.50,6.00
+"Exercise class at a leisure centre, per session",640222,2013-04,160,5.00,4.50,6.00
+"Exercise class at a leisure centre, per session",640222,2013-05,162,5.00,4.60,6.00
+"Exercise class at a leisure centre, per session",640222,2013-06,162,5.00,4.61,6.00
+"Exercise class at a leisure centre, per session",640222,2013-07,160,5.00,4.69,6.00
+"Exercise class at a leisure centre, per session",640222,2013-08,161,5.10,4.70,6.00
+"Exercise class at a leisure centre, per session",640222,2013-09,162,5.05,4.61,6.00
+"Exercise class at a leisure centre, per session",640222,2013-10,160,5.00,4.60,6.06
+"Exercise class at a leisure centre, per session",640222,2013-11,161,5.00,4.50,6.05
+"Exercise class at a leisure centre, per session",640222,2013-12,162,5.10,4.53,6.04
+"Exercise class at a leisure centre, per session",640222,2014-01,161,5.10,4.60,6.05
+"Exercise class at a leisure centre, per session",640222,2014-02,159,5.15,4.70,6.13
+"Exercise class at a leisure centre, per session",640222,2014-03,158,5.18,4.70,6.20
+"Exercise class at a leisure centre, per session",640222,2014-04,157,5.20,4.70,6.20
+"Exercise class at a leisure centre, per session",640222,2014-05,157,5.20,4.70,6.20
+"Exercise class at a leisure centre, per session",640222,2014-06,158,5.20,4.73,6.20
+"Exercise class at a leisure centre, per session",640222,2014-07,158,5.20,4.73,6.24
+"Exercise class at a leisure centre, per session",640222,2014-08,160,5.20,4.70,6.25
+"Exercise class at a leisure centre, per session",640222,2014-09,159,5.30,4.80,6.25
+"Exercise class at a leisure centre, per session",640222,2014-10,159,5.30,4.80,6.30
+"Exercise class at a leisure centre, per session",640222,2014-11,161,5.30,4.90,6.30
+"Exercise class at a leisure centre, per session",640222,2014-12,161,5.30,4.90,6.30
+"Exercise class at a leisure centre, per session",640222,2015-01,160,5.30,4.90,6.30
+"Exercise class at a leisure centre, per session",640222,2015-02,161,5.30,4.90,6.35
+"Exercise class at a leisure centre, per session",640222,2015-03,160,5.30,4.90,6.36
+"Exercise class at a leisure centre, per session",640222,2015-04,161,5.40,4.90,6.40
+"Exercise class at a leisure centre, per session",640222,2015-05,161,5.40,4.95,6.50
+"Exercise class at a leisure centre, per session",640222,2015-06,161,5.40,4.95,6.45
+"Exercise class at a leisure centre, per session",640222,2015-07,160,5.43,5.00,6.50
+"Exercise class at a leisure centre, per session",640222,2015-08,161,5.50,5.00,6.50
+"Exercise class at a leisure centre, per session",640222,2015-09,162,5.50,5.00,6.50
+"Exercise class at a leisure centre, per session",640222,2015-10,161,5.50,5.00,6.50
+"Exercise class at a leisure centre, per session",640222,2015-11,161,5.50,5.00,6.50
+"Exercise class at a leisure centre, per session",640222,2015-12,161,5.55,5.00,6.50
+"Exercise class at a leisure centre, per session",640222,2016-01,162,5.53,5.00,6.49
+"Exercise class at a leisure centre, per session",640222,2016-02,161,5.60,5.00,6.50
+"Exercise class at a leisure centre, per session",640222,2016-03,160,5.58,5.00,6.50
+"Exercise class at a leisure centre, per session",640222,2016-04,162,5.60,5.00,6.50
+"Exercise class at a leisure centre, per session",640222,2016-05,161,5.60,5.00,6.50
+"Exercise class at a leisure centre, per session",640222,2016-06,160,5.60,5.00,6.50
+"Exercise class at a leisure centre, per session",640222,2016-07,158,5.60,5.00,6.46
+"Exercise class at a leisure centre, per session",640222,2016-08,162,5.63,5.00,6.50
+"Exercise class at a leisure centre, per session",640222,2016-09,161,5.65,5.00,6.50
+"Exercise class at a leisure centre, per session",640222,2016-10,162,5.65,5.00,6.58
+"Exercise class at a leisure centre, per session",640222,2016-11,157,5.60,5.00,6.50
+"Exercise class at a leisure centre, per session",640222,2016-12,159,5.60,5.00,6.50
+"Exercise class at a leisure centre, per session",640222,2017-03,159,5.80,5.00,6.60
+"Exercise class at a leisure centre, per session",640222,2017-04,162,5.63,5.00,6.60
+"Exercise class at a leisure centre, per session",640222,2017-05,162,5.60,5.00,6.59
+"Exercise class at a leisure centre, per session",640222,2017-06,161,5.60,5.00,6.65
+"Exercise class at a leisure centre, per session",640222,2017-07,161,5.65,5.00,6.60
+"Exercise class at a leisure centre, per session",640222,2017-08,160,5.75,5.00,6.61
+"Exercise class at a leisure centre, per session",640222,2017-09,160,5.80,5.00,6.61
+"Exercise class at a leisure centre, per session",640222,2017-10,159,5.80,5.00,6.60
+"Exercise class at a leisure centre, per session",640222,2017-11,161,5.80,5.00,6.60
+"Exercise class at a leisure centre, per session",640222,2017-12,159,5.80,5.00,6.68
+"Exercise class at a leisure centre, per session",640222,2018-01,161,5.80,5.00,6.70
+"Exercise class at a leisure centre, per session",640222,2018-02,157,5.80,5.00,6.70
+"Exercise class at a leisure centre, per session",640222,2018-03,160,5.85,5.00,6.85
+"Exercise class at a leisure centre, per session",640222,2018-04,160,5.85,5.08,6.85
+"Exercise class at a leisure centre, per session",640222,2018-05,162,5.88,5.13,6.90
+"Exercise class at a leisure centre, per session",640222,2018-06,158,5.98,5.03,6.90
+"Exercise class at a leisure centre, per session",640222,2018-07,161,6.00,5.20,6.90
+"Exercise class at a leisure centre, per session",640222,2018-08,161,6.00,5.20,6.90
+"Exercise class at a leisure centre, per session",640222,2018-09,161,6.00,5.20,6.90
+"Exercise class at a leisure centre, per session",640222,2018-10,162,6.00,5.20,6.94
+"Exercise class at a leisure centre, per session",640222,2018-11,160,6.00,5.20,6.91
+"Exercise class at a leisure centre, per session",640222,2018-12,161,6.00,5.20,6.95
+"Exercise class at a leisure centre, per session",640222,2019-08,160,6.23,5.30,7.13
+"Exercise class at a leisure centre, per session",640222,2019-09,162,6.20,5.30,7.09
+"Exercise class at a leisure centre, per session",640222,2019-10,162,6.20,5.30,7.09
+"Exercise class at a leisure centre, per session",640222,2019-11,161,6.20,5.30,7.10
+"Exercise class at a leisure centre, per session",640222,2019-12,162,6.20,5.30,7.10
+"Exercise class at a leisure centre, per session",640222,2020-01,159,6.20,5.33,7.15
+"Exercise class at a leisure centre, per session",640222,2020-02,162,6.23,5.36,7.20
+"Exercise class at a leisure centre, per session",640222,2020-03,162,6.25,5.40,7.20
+"Exercise class at a leisure centre, per session",640222,2020-05,147,6.25,5.40,7.20
+"Exercise class at a leisure centre, per session",640222,2020-06,131,6.25,5.48,7.08
+"Exercise class at a leisure centre, per session",640222,2020-07,95,6.00,5.43,6.95
+"Exercise class at a leisure centre, per session",640222,2020-08,90,6.00,5.46,6.90
+"Exercise class at a leisure centre, per session",640222,2020-09,100,6.00,5.44,6.93
+"Exercise class at a leisure centre, per session",640222,2020-10,111,6.00,5.38,7.10
+"Exercise class at a leisure centre, per session",640222,2020-12,102,6.00,5.50,7.15
+"Exercise class at a leisure centre, per session",640222,2021-06,64,6.38,5.39,7.35
+"Exercise class at a leisure centre, per session",640222,2021-07,115,6.60,5.55,7.60
+"Exercise class at a leisure centre, per session",640222,2021-08,126,6.70,5.53,7.60
+"Exercise class at a leisure centre, per session",640222,2021-09,135,6.70,5.55,7.60
+"Exercise class at a leisure centre, per session",640222,2021-10,153,6.70,5.60,7.60
+"Exercise class at a leisure centre, per session",640222,2021-11,154,6.70,5.70,7.78
+"Exercise class at a leisure centre, per session",640222,2021-12,154,6.70,5.63,7.68
+"Exercise class at a leisure centre, per session",640222,2022-01,156,6.70,5.78,7.80
+"Exercise class at a leisure centre, per session",640222,2022-02,160,6.73,5.80,8.00
+"Exercise class at a leisure centre, per session",640222,2022-03,161,6.75,5.80,8.00
+"Exercise class at a leisure centre, per session",640222,2022-04,159,6.75,5.80,8.00
+"Exercise class at a leisure centre, per session",640222,2022-05,158,6.85,5.80,8.00
+"Exercise class at a leisure centre, per session",640222,2022-06,160,6.90,5.88,8.10
+"Exercise class at a leisure centre, per session",640222,2022-07,160,6.90,5.80,8.10
+"Exercise class at a leisure centre, per session",640222,2022-08,162,6.98,5.85,8.08
+"Exercise class at a leisure centre, per session",640222,2022-09,162,6.93,5.85,8.08
+"Exercise class at a leisure centre, per session",640222,2022-10,162,7.00,5.85,8.08
+"Exercise class at a leisure centre, per session",640222,2022-11,161,7.00,6.00,8.10
+"Exercise class at a leisure centre, per session",640222,2022-12,161,7.00,6.00,8.10
+"Exercise class at a leisure centre, per session",640222,2023-01,161,7.00,6.00,8.00
+"Exercise class at a leisure centre, per session",640222,2023-02,162,7.00,6.00,8.00
+"Exercise class at a leisure centre, per session",640222,2023-03,161,7.00,6.00,8.00
+"Exercise class at a leisure centre, per session",640222,2023-04,160,7.03,6.00,8.50
+"Exercise class at a leisure centre, per session",640222,2023-05,160,7.28,6.00,8.56
+"Exercise class at a leisure centre, per session",640222,2023-06,161,7.50,6.00,8.80
+"Exercise class at a leisure centre, per session",640222,2023-07,159,7.50,6.20,8.85
+"Exercise class at a leisure centre, per session",640222,2023-08,160,7.50,6.29,8.80
+"Exercise class at a leisure centre, per session",640222,2023-09,161,7.50,6.35,8.80
+"Exercise class at a leisure centre, per session",640222,2023-10,161,7.50,6.40,8.80
+"Exercise class at a leisure centre, per session",640222,2023-11,161,7.50,6.50,8.80
+"Exercise class at a leisure centre, per session",640222,2023-12,161,7.50,6.50,8.80
+"Exercise class at a leisure centre, per session",640222,2024-01,160,7.50,6.48,8.84
+"Exercise class at a leisure centre, per session",640222,2024-02,158,7.50,6.43,8.99
+"Exercise class at a leisure centre, per session",640222,2024-03,160,7.55,6.50,8.99
+"Exercise class at a leisure centre, per session",640222,2024-04,162,7.65,6.50,9.00
+"Exercise class at a leisure centre, per session",640222,2024-05,159,7.70,6.50,9.00
+"Exercise class at a leisure centre, per session",640222,2024-06,158,7.70,6.50,9.48
+"Exercise class at a leisure centre, per session",640222,2024-07,159,7.70,6.58,9.63
+"Exercise class at a leisure centre, per session",640222,2024-08,157,7.85,6.60,9.60
+"Exercise class at a leisure centre, per session",640222,2024-09,161,7.80,6.60,9.50
+"Exercise class at a leisure centre, per session",640222,2024-10,161,7.80,6.60,9.50
+"Exercise class at a leisure centre, per session",640222,2024-11,159,7.80,6.73,9.48
+"Exercise class at a leisure centre, per session",640222,2024-12,161,7.80,6.70,9.50
+"Exercise class at a leisure centre, per session",640222,2025-01,161,7.80,6.75,9.50
+"Exercise class at a leisure centre, per session",640222,2025-02,162,7.83,6.76,9.61
+"Exercise class at a leisure centre, per session",640222,2025-03,162,7.93,6.93,9.80
+"Exercise class at a leisure centre, per session",640222,2025-04,162,7.93,6.93,9.80
+"Exercise class at a leisure centre, per session",640222,2025-05,161,8.00,7.00,9.95
+"Exercise class at a leisure centre, per session",640222,2025-06,162,8.00,7.00,10.00
+"Exercise class at a leisure centre, per session",640222,2025-07,162,8.10,7.00,10.00
+"Exercise class at a leisure centre, per session",640222,2025-08,161,8.20,7.00,10.00
+"Exercise class at a leisure centre, per session",640222,2025-09,162,8.23,7.03,10.00
+"Exercise class at a leisure centre, per session",640222,2025-10,162,8.23,7.03,10.00
+"Exercise class at a leisure centre, per session",640222,2025-11,162,8.23,7.10,10.00
+"Exercise class at a leisure centre, per session",640222,2025-12,162,8.23,7.10,10.00
+"Exercise class at a leisure centre, per session",640222,2026-01,162,8.23,7.10,10.00
+"Exercise class at a leisure centre, per session",640222,2026-02,162,8.28,7.11,10.00
+"Exercise class at a leisure centre, per session",640222,2026-03,162,8.23,7.15,10.00
+"Exercise class at a leisure centre, per session",640222,2026-04,162,8.23,7.15,10.00
+"Exercise class at a leisure centre, per session",640222,2026-05,162,8.45,7.19,10.04
+"Exercise class at a leisure centre, per session",640222,2026-06,161,8.40,7.30,10.50
+"Exercise class at a leisure centre, per session",640222,2026-07,162,8.58,7.41,10.50
+"Exercise class at a leisure centre, per session",640222,2026-08,161,8.60,7.45,10.50
+"Exercise class at a leisure centre, per session",640222,2026-09,162,8.65,7.45,10.50
+"Exercise class at a leisure centre, per session",640222,2026-10,162,8.70,7.45,10.50
+"Exercise class at a leisure centre, per session",640222,2026-11,160,8.78,7.45,10.53
+"Adult off-peak swim, per session",640219,2013-01,171,3.80,3.33,4.28
+"Adult off-peak swim, per session",640219,2013-02,170,3.80,3.35,4.30
+"Adult off-peak swim, per session",640219,2013-03,170,3.83,3.40,4.39
+"Adult off-peak swim, per session",640219,2013-04,172,3.85,3.39,4.40
+"Adult off-peak swim, per session",640219,2013-05,171,3.85,3.40,4.40
+"Adult off-peak swim, per session",640219,2013-06,173,3.85,3.45,4.40
+"Adult off-peak swim, per session",640219,2013-07,172,3.90,3.44,4.40
+"Adult off-peak swim, per session",640219,2013-08,172,3.90,3.50,4.40
+"Adult off-peak swim, per session",640219,2013-09,172,3.90,3.50,4.40
+"Adult off-peak swim, per session",640219,2013-10,171,3.90,3.50,4.40
+"Adult off-peak swim, per session",640219,2013-11,170,3.90,3.50,4.40
+"Adult off-peak swim, per session",640219,2013-12,173,3.90,3.50,4.50
+"Adult off-peak swim, per session",640219,2014-01,170,3.93,3.50,4.48
+"Adult off-peak swim, per session",640219,2014-02,171,3.95,3.50,4.50
+"Adult off-peak swim, per session",640219,2014-03,170,3.95,3.50,4.50
+"Adult off-peak swim, per session",640219,2014-04,172,3.95,3.50,4.50
+"Adult off-peak swim, per session",640219,2014-05,173,3.95,3.50,4.50
+"Adult off-peak swim, per session",640219,2014-06,172,4.00,3.50,4.50
+"Adult off-peak swim, per session",640219,2014-07,173,4.00,3.50,4.50
+"Adult off-peak swim, per session",640219,2014-08,173,4.00,3.50,4.50
+"Adult off-peak swim, per session",640219,2014-09,173,4.00,3.50,4.50
+"Adult off-peak swim, per session",640219,2014-10,173,4.00,3.50,4.50
+"Adult off-peak swim, per session",640219,2014-11,173,4.00,3.50,4.50
+"Adult off-peak swim, per session",640219,2014-12,173,4.00,3.50,4.60
+"Adult off-peak swim, per session",640219,2015-01,173,4.00,3.55,4.60
+"Adult off-peak swim, per session",640219,2015-02,173,4.00,3.55,4.60
+"Adult off-peak swim, per session",640219,2015-03,173,4.00,3.55,4.60
+"Adult off-peak swim, per session",640219,2015-04,173,4.00,3.55,4.60
+"Adult off-peak swim, per session",640219,2015-05,173,4.00,3.60,4.60
+"Adult off-peak swim, per session",640219,2015-06,172,4.00,3.60,4.60
+"Adult off-peak swim, per session",640219,2015-07,172,4.00,3.60,4.60
+"Adult off-peak swim, per session",640219,2015-08,174,4.00,3.60,4.60
+"Adult off-peak swim, per session",640219,2015-09,173,4.00,3.60,4.60
+"Adult off-peak swim, per session",640219,2015-10,172,4.05,3.60,4.60
+"Adult off-peak swim, per session",640219,2015-11,174,4.03,3.60,4.60
+"Adult off-peak swim, per session",640219,2015-12,171,4.05,3.63,4.60
+"Adult off-peak swim, per session",640219,2016-01,174,4.03,3.60,4.60
+"Adult off-peak swim, per session",640219,2016-02,173,4.05,3.60,4.60
+"Adult off-peak swim, per session",640219,2016-03,172,4.10,3.60,4.60
+"Adult off-peak swim, per session",640219,2016-04,173,4.10,3.65,4.60
+"Adult off-peak swim, per session",640219,2016-05,173,4.10,3.70,4.70
+"Adult off-peak swim, per session",640219,2016-06,172,4.10,3.69,4.70
+"Adult off-peak swim, per session",640219,2016-07,174,4.15,3.70,4.70
+"Adult off-peak swim, per session",640219,2016-08,172,4.15,3.75,4.75
+"Adult off-peak swim, per session",640219,2016-09,174,4.10,3.75,4.75
+"Adult off-peak swim, per session",640219,2016-10,173,4.15,3.75,4.75
+"Adult off-peak swim, per session",640219,2016-11,172,4.10,3.75,4.75
+"Adult off-peak swim, per session",640219,2016-12,172,4.10,3.80,4.75
+"Adult off-peak swim, per session",640219,2017-03,172,4.20,3.80,4.71
+"Adult off-peak swim, per session",640219,2017-04,174,4.20,3.80,4.75
+"Adult off-peak swim, per session",640219,2017-05,172,4.20,3.80,4.80
+"Adult off-peak swim, per session",640219,2017-06,169,4.20,3.85,4.80
+"Adult off-peak swim, per session",640219,2017-07,170,4.20,3.81,4.85
+"Adult off-peak swim, per session",640219,2017-08,170,4.20,3.86,4.89
+"Adult off-peak swim, per session",640219,2017-09,171,4.25,3.90,4.88
+"Adult off-peak swim, per session",640219,2017-10,171,4.20,3.90,4.85
+"Adult off-peak swim, per session",640219,2017-11,171,4.25,3.90,4.88
+"Adult off-peak swim, per session",640219,2017-12,171,4.30,3.90,4.90
+"Adult off-peak swim, per session",640219,2018-01,171,4.30,3.90,4.90
+"Adult off-peak swim, per session",640219,2018-02,171,4.30,3.90,4.90
+"Adult off-peak swim, per session",640219,2018-03,172,4.35,3.90,4.90
+"Adult off-peak swim, per session",640219,2018-04,171,4.35,3.90,4.90
+"Adult off-peak swim, per session",640219,2018-05,174,4.35,3.90,4.90
+"Adult off-peak swim, per session",640219,2018-06,170,4.40,3.96,4.90
+"Adult off-peak swim, per session",640219,2018-07,174,4.40,3.95,5.00
+"Adult off-peak swim, per session",640219,2018-08,174,4.40,4.00,5.00
+"Adult off-peak swim, per session",640219,2018-09,173,4.40,4.00,5.00
+"Adult off-peak swim, per session",640219,2018-10,174,4.40,4.00,5.00
+"Adult off-peak swim, per session",640219,2018-11,174,4.40,4.00,5.00
+"Adult off-peak swim, per session",640219,2018-12,174,4.40,4.00,5.00
+"Adult off-peak swim, per session",640219,2019-08,173,4.60,4.00,5.20
+"Adult off-peak swim, per session",640219,2019-09,173,4.60,4.00,5.10
+"Adult off-peak swim, per session",640219,2019-10,173,4.60,4.00,5.10
+"Adult off-peak swim, per session",640219,2019-11,173,4.60,4.00,5.10
+"Adult off-peak swim, per session",640219,2019-12,173,4.60,4.00,5.10
+"Adult off-peak swim, per session",640219,2020-01,169,4.60,4.00,5.10
+"Adult off-peak swim, per session",640219,2020-02,171,4.60,4.00,5.10
+"Adult off-peak swim, per session",640219,2020-03,171,4.60,4.00,5.10
+"Adult off-peak swim, per session",640219,2020-08,61,4.80,4.00,5.50
+"Adult off-peak swim, per session",640219,2020-09,95,4.90,4.00,5.43
+"Adult off-peak swim, per session",640219,2020-10,117,4.80,4.00,5.30
+"Adult off-peak swim, per session",640219,2020-12,125,4.70,4.00,5.30
+"Adult off-peak swim, per session",640219,2021-07,123,4.90,4.50,5.50
+"Adult off-peak swim, per session",640219,2021-08,135,4.90,4.50,5.50
+"Adult off-peak swim, per session",640219,2021-09,144,4.90,4.50,5.54
+"Adult off-peak swim, per session",640219,2021-10,162,4.90,4.35,5.50
+"Adult off-peak swim, per session",640219,2021-11,164,4.90,4.40,5.50
+"Adult off-peak swim, per session",640219,2021-12,169,4.90,4.40,5.50
+"Adult off-peak swim, per session",640219,2022-01,170,4.93,4.40,5.50
+"Adult off-peak swim, per session",640219,2022-02,171,5.00,4.50,5.50
+"Adult off-peak swim, per session",640219,2022-03,172,5.00,4.50,5.50
+"Adult off-peak swim, per session",640219,2022-04,173,5.00,4.50,5.50
+"Adult off-peak swim, per session",640219,2022-05,171,5.00,4.50,5.63
+"Adult off-peak swim, per session",640219,2022-06,171,5.05,4.50,5.65
+"Adult off-peak swim, per session",640219,2022-07,170,5.08,4.50,5.69
+"Adult off-peak swim, per session",640219,2022-08,170,5.10,4.50,5.70
+"Adult off-peak swim, per session",640219,2022-09,171,5.10,4.55,5.73
+"Adult off-peak swim, per session",640219,2022-10,171,5.10,4.50,5.80
+"Adult off-peak swim, per session",640219,2022-11,171,5.10,4.50,5.80
+"Adult off-peak swim, per session",640219,2022-12,171,5.10,4.50,5.80
+"Adult off-peak swim, per session",640219,2023-01,174,5.18,4.60,5.80
+"Adult off-peak swim, per session",640219,2023-02,174,5.25,4.53,5.88
+"Adult off-peak swim, per session",640219,2023-03,173,5.25,4.60,5.95
+"Adult off-peak swim, per session",640219,2023-04,171,5.25,4.60,5.93
+"Adult off-peak swim, per session",640219,2023-05,173,5.25,4.65,6.00
+"Adult off-peak swim, per session",640219,2023-06,172,5.40,4.80,6.11
+"Adult off-peak swim, per session",640219,2023-07,173,5.50,4.90,6.15
+"Adult off-peak swim, per session",640219,2023-08,174,5.50,4.95,6.24
+"Adult off-peak swim, per session",640219,2023-09,174,5.50,4.96,6.24
+"Adult off-peak swim, per session",640219,2023-10,174,5.50,4.96,6.24
+"Adult off-peak swim, per session",640219,2023-11,174,5.50,4.99,6.30
+"Adult off-peak swim, per session",640219,2023-12,174,5.55,4.99,6.30
+"Adult off-peak swim, per session",640219,2024-01,173,5.55,4.99,6.38
+"Adult off-peak swim, per session",640219,2024-02,169,5.60,4.95,6.30
+"Adult off-peak swim, per session",640219,2024-03,171,5.55,5.00,6.45
+"Adult off-peak swim, per session",640219,2024-04,174,5.60,5.00,6.50
+"Adult off-peak swim, per session",640219,2024-05,171,5.70,5.00,6.50
+"Adult off-peak swim, per session",640219,2024-06,171,5.80,5.20,6.75
+"Adult off-peak swim, per session",640219,2024-07,171,5.80,5.20,6.75
+"Adult off-peak swim, per session",640219,2024-08,171,5.80,5.20,6.75
+"Adult off-peak swim, per session",640219,2024-09,173,5.90,5.20,6.75
+"Adult off-peak swim, per session",640219,2024-10,173,5.90,5.20,6.75
+"Adult off-peak swim, per session",640219,2024-11,172,5.90,5.24,6.80
+"Adult off-peak swim, per session",640219,2024-12,174,5.90,5.21,6.79
+"Adult off-peak swim, per session",640219,2025-01,173,5.90,5.20,6.75
+"Adult off-peak swim, per session",640219,2025-02,174,5.93,5.20,6.75
+"Adult off-peak swim, per session",640219,2025-03,174,5.93,5.20,6.75
+"Adult off-peak swim, per session",640219,2025-04,174,6.00,5.33,6.80
+"Adult off-peak swim, per session",640219,2025-05,174,6.00,5.43,6.89
+"Adult off-peak swim, per session",640219,2025-06,174,6.00,5.50,6.99
+"Adult off-peak swim, per session",640219,2025-07,174,6.13,5.50,7.00
+"Adult off-peak swim, per session",640219,2025-08,173,6.20,5.50,7.00
+"Adult off-peak swim, per session",640219,2025-09,174,6.20,5.50,7.00
+"Adult off-peak swim, per session",640219,2025-10,174,6.20,5.51,7.00
+"Adult off-peak swim, per session",640219,2025-11,174,6.20,5.51,7.00
+"Adult off-peak swim, per session",640219,2025-12,173,6.25,5.60,7.00
+"Adult off-peak swim, per session",640219,2026-01,174,6.20,5.60,7.00
+"Adult off-peak swim, per session",640219,2026-02,173,6.25,5.60,7.00
+"Adult off-peak swim, per session",640219,2026-03,174,6.25,5.60,7.20
+"Adult off-peak swim, per session",640219,2026-04,174,6.30,5.60,7.28
+"Adult off-peak swim, per session",640219,2026-05,173,6.40,5.80,7.35
+"Adult off-peak swim, per session",640219,2026-06,174,6.43,5.84,7.50
+"Adult off-peak swim, per session",640219,2026-07,173,6.50,5.85,7.50
+"Adult off-peak swim, per session",640219,2026-08,173,6.50,5.85,7.50
+"Adult off-peak swim, per session",640219,2026-09,174,6.50,5.86,7.50
+"Adult off-peak swim, per session",640219,2026-10,174,6.55,5.86,7.50
+"Adult off-peak swim, per session",640219,2026-11,174,6.55,5.86,7.50
